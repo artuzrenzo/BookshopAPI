@@ -1,0 +1,24 @@
+[
+  {
+    "isbn": "1111",
+    "title": "Node.js Essentials",
+    "author": "John Smith",
+    "reviews": [
+      {
+        "user": "renzo"
+      }
+    ]
+  },
+  {
+    "isbn": "2222",
+    "title": "Learning Express.js",
+    "author": "Jane Doe",
+    "reviews": []
+  },
+  {
+    "isbn": "3333",
+    "title": "JavaScript Advanced Guide",
+    "author": "John Smith",
+    "reviews": []
+  }
+]
